@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scenery — PaperFish Photography</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body class="page-gallery">
+
+  <nav class="nav nav--visible">
+    <a href="../index.html" class="nav__logo">PaperFish</a>
+    <ul class="nav__links">
+      <li class="nav__dropdown">
+        <span class="nav__dropdown-trigger">
+          Gallery
+          <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M1 1l4 4 4-4"/>
+          </svg>
+        </span>
+        <div class="nav__dropdown-panel">
+          <a href="../birds/index.html" class="nav__dropdown-item">
+            <img src="../photos/covers/birds.jpg" alt="Birds" />
+            <div class="nav__dropdown-item-info">
+              <div class="nav__dropdown-item-label">Birds</div>
+              <div class="nav__dropdown-item-count">鸟类</div>
+            </div>
+          </a>
+          <a href="../scenery/index.html" class="nav__dropdown-item">
+            <img src="../photos/covers/scenery.jpg" alt="Scenery" />
+            <div class="nav__dropdown-item-info">
+              <div class="nav__dropdown-item-label">Scenery</div>
+              <div class="nav__dropdown-item-count">风光</div>
+            </div>
+          </a>
+          <a href="../aviation/index.html" class="nav__dropdown-item">
+            <img src="../photos/covers/aviation.jpg" alt="Aviation" />
+            <div class="nav__dropdown-item-info">
+              <div class="nav__dropdown-item-label">Aviation</div>
+              <div class="nav__dropdown-item-count">航空</div>
+            </div>
+          </a>
+          <a href="../humanity/index.html" class="nav__dropdown-item">
+            <img src="../photos/covers/humanity.jpg" alt="Humanity" />
+            <div class="nav__dropdown-item-info">
+              <div class="nav__dropdown-item-label">Humanity</div>
+              <div class="nav__dropdown-item-count">人文</div>
+            </div>
+          </a>
+        </div>
+      </li>
+      <li><a href="../about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <section class="feature">
+    <div class="feature__bg">
+      <img src="../photos/covers/scenery.jpg" alt="Scenery Feature" />
+    </div>
+    <div class="feature__content">
+      <div class="feature__label">Gallery · 02</div>
+      <h1 class="feature__title">Scenery</h1>
+      <p class="feature__desc">
+        山川大地，是时间最壮阔的画布。<br/>
+        光影流转之间，万物皆有其静默之美。
+      </p>
+      <div class="feature__exif">
+        <span class="exif-tag">© PaperFish</span>
+        <span class="exif-tag">Landscape Photography</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <div class="gallery__header">
+      <div class="gallery__title">Scenery · 风光</div>
+      <div class="gallery__count">加载中…</div>
+    </div>
+    <div class="gallery__grid" data-category="scenery"></div>
+  </section>
+
+  <div class="lightbox">
+    <div class="lightbox__image-area">
+      <img class="lightbox__img" src="" alt="" />
+      <div class="lightbox__close">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M2 2l12 12M14 2L2 14"/>
+        </svg>
+      </div>
+      <div class="lightbox__nav">
+        <button class="lightbox__prev">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M10 3L5 8l5 5"/>
+          </svg>
+        </button>
+        <span class="lightbox__counter">1 / 1</span>
+        <button class="lightbox__next">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 3l5 5-5 5"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="lightbox__sidebar">
+      <div>
+        <div class="lb-section-title">Photo</div>
+        <div class="lb-photo-title">—</div>
+        <div class="lb-photo-desc"></div>
+      </div>
+      <div>
+        <div class="lb-section-title">Details</div>
+        <div class="lb-meta-row">
+          <span class="lb-meta-label">Date</span>
+          <span class="lb-meta-value lb-val-date">—</span>
+        </div>
+        <div class="lb-meta-row">
+          <span class="lb-meta-label">Location</span>
+          <span class="lb-meta-value lb-val-location">—</span>
+        </div>
+      </div>
+      <div>
+        <div class="lb-section-title">EXIF</div>
+        <div class="lb-exif-grid">
+          <div class="lb-exif-item">
+            <div class="lb-exif-item-label">Camera</div>
+            <div class="lb-exif-item-value lb-val-camera">—</div>
+          </div>
+          <div class="lb-exif-item">
+            <div class="lb-exif-item-label">Lens</div>
+            <div class="lb-exif-item-value lb-val-lens">—</div>
+          </div>
+          <div class="lb-exif-item">
+            <div class="lb-exif-item-label">Focal</div>
+            <div class="lb-exif-item-value lb-val-focal">—</div>
+          </div>
+          <div class="lb-exif-item">
+            <div class="lb-exif-item-label">Aperture</div>
+            <div class="lb-exif-item-value lb-val-aperture">—</div>
+          </div>
+          <div class="lb-exif-item">
+            <div class="lb-exif-item-label">Shutter</div>
+            <div class="lb-exif-item-value lb-val-shutter">—</div>
+          </div>
+          <div class="lb-exif-item">
+            <div class="lb-exif-item-label">ISO</div>
+            <div class="lb-exif-item-value lb-val-iso">—</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__logo">PaperFish</div>
+    <div class="footer__copyright">© 2025 PaperFish · All Rights Reserved</div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

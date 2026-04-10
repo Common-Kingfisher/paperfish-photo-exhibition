@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — PaperFish Photography</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- 引入了极具优雅感的 Serif 字体和现代感 Sans-serif、Monospace 字体 -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- === 新增的美化 CSS (建议后续移动到 css/style.css) === -->
+ <!-- === 适配暗黑背景（Dark Mode）的美化 CSS === -->
+  <style>
+    /* 强制重置一下背景色确保一致性（如果你的 style.css 已经写了，这句可以删掉） */
+    body.page-about {
+      background-color: #121212; 
+      color: #e0e0e0;
+    }
+
+    /* Hero 区域美化：暗黑系配色 */
+    .about-hero {
+      text-align: center;
+      padding: 100px 20px 60px;
+    }
+    .about-hero__eyebrow {
+      font-family: 'Inter', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 0.8rem;
+      color: #888888; /* 浅灰色 */
+      margin-bottom: 1rem;
+    }
+    .about-hero__title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4.5rem;
+      font-weight: 400;
+      color: #ffffff; /* 纯白色标题，提高辨识度 */
+      margin: 0 0 1rem;
+    }
+    .about-hero__subtitle {
+      font-family: 'Inter', sans-serif;
+      color: #aaaaaa; /* 柔和的浅灰 */
+      font-weight: 300;
+      font-size: 1.1rem;
+    }
+
+    /* 个人介绍区域：响应式网格布局 */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px 80px;
+    }
+    @media (min-width: 768px) {
+      .about-grid {
+        grid-template-columns: 4.5fr 7.5fr; 
+        gap: 60px;
+        align-items: flex-start;
+      }
+    }
+
+    /* 照片样式美化：暗色背景下的阴影处理 */
+    .about-image-wrapper {
+      position: relative;
+    }
+    .about-image-wrapper img {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      /* 暗黑模式下，阴影需要更深更黑才能体现出立体感 */
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6); 
+      object-fit: cover;
+      aspect-ratio: 3 / 4; 
+    }
+
+    /* 信息区块美化 */
+    .about-block {
+      margin-bottom: 40px;
+    }
+    .about-block__label {
+      font-family: 'JetBrains Mono', monospace;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      color: #ffffff; /* 纯白标签 */
+      margin-bottom: 1rem;
+      border-bottom: 1px solid #333333; /* 暗黑背景下的深灰分割线 */
+      padding-bottom: 0.5rem;
+    }
+    .about-block__content p {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.8;
+      color: #cccccc; /* 易于阅读的正文浅灰色 */
+      margin-bottom: 1rem;
+      font-weight: 300;
+    }
+
+    /* 装备列表美化 */
+    .about-gear-list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .about-gear-item {
+      display: flex;
+      flex-direction: column;
+    }
+    @media (min-width: 600px) {
+      .about-gear-item {
+        flex-direction: row;
+        align-items: baseline;
+      }
+    }
+    .about-gear-item__category {
+      font-family: 'JetBrains Mono', monospace;
+      color: #888888;
+      font-size: 0.85rem;
+      width: 100px;
+      flex-shrink: 0;
+    }
+    .about-gear-item__name {
+      font-family: 'Inter', sans-serif;
+      color: #eeeeee; /* 高亮装备名称 */
+      font-weight: 400;
+    }
+
+    /* 邮箱链接美化 */
+    .about-contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Inter', sans-serif;
+      color: #ffffff; /* 纯白链接 */
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid #ffffff;
+      padding-bottom: 2px;
+      transition: opacity 0.3s ease;
+    }
+    .about-contact-link:hover {
+      opacity: 0.6;
+    }
+  </style>
+</head>
+
+<body class="page-about">
+
+  <!-- 导航栏保持不变 -->
+  <nav class="nav nav--visible">
+    <!-- ... (此处省略你的原有 Nav 代码，保持原样即可) ... -->
+    <a href="index.html" class="nav__logo">PaperFish</a>
+    <ul class="nav__links">
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== About Hero ========== -->
+  <section class="about-hero reveal">
+    <div class="about-hero__inner">
+      <p class="about-hero__eyebrow">About the Photographer</p>
+      <h1 class="about-hero__title">PaperFish</h1>
+      <p class="about-hero__subtitle">
+        用镜头丈量世界，用光影书写时间。
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== 个人介绍 ========== -->
+  <section class="about-body">
+    <!-- 新增的 about-grid 网格容器 -->
+    <div class="about-body__inner about-grid">
+      
+      <!-- [1] 左侧：你的个人照片 -->
+      <div class="about-image-wrapper reveal">
+        <!-- 请修改下方的 src 路径来替换你的照片 -->
+        <img src="photos/my-profile.jpg" alt="PaperFish Photographer" />
+      </div>
+
+      <!-- [2] 右侧：文字信息 -->
+      <div class="about-info-wrapper">
+        <div class="about-block reveal">
+          <div class="about-block__label">Story</div>
+          <div class="about-block__content">
+            <p>
+              PaperFish 是一位业余摄影师，热爱自然与飞行。
+              从第一次举起相机的那天起，镜头就成了观察世界的另一双眼睛。
+            </p>
+            <p>
+              拍鸟，是因为它们的自由；拍风光，是因为山川的壮阔；
+              拍航空，是因为对飞翔的向往；拍人文，是因为相信每个普通的瞬间都值得被记住。
+            </p>
+          </div>
+        </div>
+
+        <div class="about-block reveal">
+          <div class="about-block__label">Gear</div>
+          <div class="about-block__content">
+            <div class="about-gear-list">
+              <div class="about-gear-item">
+                <div class="about-gear-item__category">Camera</div>
+                <div class="about-gear-item__name">Sony α7m3</div>
+              </div>
+              <div class="about-gear-item">
+                <div class="about-gear-item__category">Lens</div>
+                <div class="about-gear-item__name">FE 200-600mm F5.6-6.3 G OSS<br>Sigma 24-70mm F2.8 DG DN II ｜ Art</div>
+              </div>
+              <div class="about-gear-item">
+                <div class="about-gear-item__category">Edit</div>
+                <div class="about-gear-item__name">Lightroom / Photoshop</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-block reveal">
+          <div class="about-block__label">Contact</div>
+          <div class="about-block__content">
+            <p>
+              如果你喜欢这里的照片，或者想聊聊摄影，欢迎联系我。
+            </p>
+            <div class="about-contact-links">
+              <!-- 注意：这里增加了 mailto: 这样点击时才会自动调用邮件客户端 -->
+              <a href="mailto:byzhang331@163.com" class="about-contact-link">
+                <span class="about-contact-link__icon">✉</span>
+                byzhang331@163.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </div> <!-- 右侧文字信息结束 -->
+
+    </div>
+  </section>
+
+  <!-- ========== 分区入口 (保持原样) ========== -->
+  <section class="about-galleries reveal">
+    <!-- ... (此处省略你的原有 Galleries 链接代码，保持原样即可) ... -->
+  </section>
+
+  <!-- Footer 保持原样 -->
+  <footer class="footer">
+    <div class="footer__logo">PaperFish</div>
+    <div class="footer__copyright">© 2025 PaperFish · All Rights Reserved</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PaperFish — Photography</title>
+  <meta name="description" content="PaperFish 的摄影作品集 — 鸟类、风光、航空、人文" />
+
+  <!-- 字体 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="page-home">
+
+  <!-- ========== 导航 ========== -->
+  <nav class="nav nav--hidden">
+    <a href="index.html" class="nav__logo">PaperFish</a>
+    <ul class="nav__links">
+
+      <!-- 分区下拉菜单 -->
+      <li class="nav__dropdown">
+        <span class="nav__dropdown-trigger">
+          Gallery
+          <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M1 1l4 4 4-4"/>
+          </svg>
+        </span>
+        <div class="nav__dropdown-panel">
+
+          <a href="birds/index.html" class="nav__dropdown-item">
+            <img src="photos/covers/birds.jpg" alt="Birds" />
+            <div class="nav__dropdown-item-info">
+              <div class="nav__dropdown-item-label">Birds</div>
+              <div class="nav__dropdown-item-count">鸟类</div>
+            </div>
+          </a>
+
+          <a href="scenery/index.html" class="nav__dropdown-item">
+            <img src="photos/covers/scenery.jpg" alt="Scenery" />
+            <div class="nav__dropdown-item-info">
+              <div class="nav__dropdown-item-label">Scenery</div>
+              <div class="nav__dropdown-item-count">风光</div>
+            </div>
+          </a>
+
+          <a href="aviation/index.html" class="nav__dropdown-item">
+            <img src="photos/covers/aviation.jpg" alt="Aviation" />
+            <div class="nav__dropdown-item-info">
+              <div class="nav__dropdown-item-label">Aviation</div>
+              <div class="nav__dropdown-item-count">航空</div>
+            </div>
+          </a>
+
+          <a href="humanity/index.html" class="nav__dropdown-item">
+            <img src="photos/covers/humanity.jpg" alt="Humanity" />
+            <div class="nav__dropdown-item-info">
+              <div class="nav__dropdown-item-label">Humanity</div>
+              <div class="nav__dropdown-item-count">人文</div>
+            </div>
+          </a>
+
+        </div>
+      </li>
+
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== Hero 全屏封面 ========== -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src="photos/covers/hero.jpg" alt="PaperFish Photography" />
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Photography by</p>
+      <h1 class="hero__title">PaperFish</h1>
+      <p class="hero__subtitle">Birds &nbsp;·&nbsp; Scenery &nbsp;·&nbsp; Aviation &nbsp;·&nbsp; Humanity</p>
+    </div>
+    <div class="hero__scroll">
+      <span class="hero__scroll-text">Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== 简介语 ========== -->
+  <section class="intro reveal">
+    <p class="intro__quote">
+      用快门定格那些<em>稍纵即逝</em>的瞬间，<br />
+      让光与影讲述它们自己的故事。
+    </p>
+    <p class="intro__sub">
+      © PaperFish &nbsp;|&nbsp; All Rights Reserved
+    </p>
+  </section>
+
+  <!-- ========== 四个分区入口 ========== -->
+  <section class="categories">
+    <div class="categories__grid">
+
+      <a href="birds/index.html"
+         class="category-card reveal"
+         data-category="birds">
+        <img class="category-card__img"
+             src="photos/covers/birds.jpg"
+             alt="Birds" />
+        <div class="category-card__overlay">
+          <div class="category-card__num">01</div>
+          <div class="category-card__title">Birds</div>
+          <div class="category-card__title-cn">
+            鸟类 &nbsp;·&nbsp;
+            <span class="category-card__count">— 张</span>
+          </div>
+        </div>
+        <div class="category-card__arrow">
+          <svg width="14" height="14" viewBox="0 0 14 14"
+               fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M2 7h10M8 3l4 4-4 4"/>
+          </svg>
+        </div>
+      </a>
+
+      <a href="scenery/index.html"
+         class="category-card reveal reveal--d1"
+         data-category="scenery">
+        <img class="category-card__img"
+             src="photos/covers/scenery.jpg"
+             alt="Scenery" />
+        <div class="category-card__overlay">
+          <div class="category-card__num">02</div>
+          <div class="category-card__title">Scenery</div>
+          <div class="category-card__title-cn">
+            风光 &nbsp;·&nbsp;
+            <span class="category-card__count">— 张</span>
+          </div>
+        </div>
+        <div class="category-card__arrow">
+          <svg width="14" height="14" viewBox="0 0 14 14"
+               fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M2 7h10M8 3l4 4-4 4"/>
+          </svg>
+        </div>
+      </a>
+
+      <a href="aviation/index.html"
+         class="category-card reveal reveal--d2"
+         data-category="aviation">
+        <img class="category-card__img"
+             src="photos/covers/aviation.jpg"
+             alt="Aviation" />
+        <div class="category-card__overlay">
+          <div class="category-card__num">03</div>
+          <div class="category-card__title">Aviation</div>
+          <div class="category-card__title-cn">
+            航空 &nbsp;·&nbsp;
+            <span class="category-card__count">— 张</span>
+          </div>
+        </div>
+        <div class="category-card__arrow">
+          <svg width="14" height="14" viewBox="0 0 14 14"
+               fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M2 7h10M8 3l4 4-4 4"/>
+          </svg>
+        </div>
+      </a>
+
+      <a href="humanity/index.html"
+         class="category-card reveal reveal--d3"
+         data-category="humanity">
+        <img class="category-card__img"
+             src="photos/covers/humanity.jpg"
+             alt="Humanity" />
+        <div class="category-card__overlay">
+          <div class="category-card__num">04</div>
+          <div class="category-card__title">Humanity</div>
+          <div class="category-card__title-cn">
+            人文 &nbsp;·&nbsp;
+            <span class="category-card__count">— 张</span>
+          </div>
+        </div>
+        <div class="category-card__arrow">
+          <svg width="14" height="14" viewBox="0 0 14 14"
+               fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M2 7h10M8 3l4 4-4 4"/>
+          </svg>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="footer">
+    <div class="footer__logo">PaperFish</div>
+    <div class="footer__copyright">
+      © 2025 PaperFish · All Rights Reserved
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
